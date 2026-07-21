@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindBox</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>📦 FindBox</h1>
+        <p>Поиск товаров на складе</p>
+    </header>
+
+    <section class="search-section">
+
+        <input
+            id="searchInput"
+            type="text"
+            placeholder="Введите артикул">
+
+        <button id="searchButton">
+            🔍 Найти
+        </button>
+
+        <button id="showAllButton">
+            📋 Все товары
+        </button>
+
+    </section>
+
+    <section class="add-section">
+
+        <h2>➕ Добавить товар</h2>
+
+        <input id="articleInput" type="text" placeholder="Артикул">
+        <input id="nameInput" type="text" placeholder="Название">
+
+        <select id="rowInput">
+            <option value="">Ряд</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+            <option>10</option>
+            <option>11</option>
+            <option>12</option>
+        </select>
+
+        <div class="side-group">
+
+            <span>Сторона:</span>
+
+            <label>
+                <input type="radio" name="side" value="Левая" checked>
+                Левая
+            </label>
+
+            <label>
+                <input type="radio" name="side" value="Правая">
+                Правая
+            </label>
+
+        </div>
+
+        <select id="floorInput">
+            <option value="">Этаж</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+
+        <input id="cellInput" type="text" placeholder="Ячейка">
+
+        <button id="addButton">
+            💾 Добавить товар
+        </button>
+
+    </section>
+
+    <section id="result"></section>
+
+    <div id="message"></div>
+
+</div>
+
+<script src="storage.js"></script>
+<script src="products.js"></script>
+<script src="ui.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

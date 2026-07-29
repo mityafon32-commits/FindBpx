@@ -70,7 +70,7 @@ function createEditCard(product) {
         <span>Левая</span>
 
         <input
-            type="radio"d
+            type="radio"
             name="editSide"
             value="Левая"
             ${product.side === "Левая" ? "checked" : ""}>
@@ -86,7 +86,7 @@ function createEditCard(product) {
             ${product.side === "Правая" ? "checked" : ""}>
     </label>
 
-</div>ф
+</div>
 
             <label>Этаж</label>
             <input id="editFloor" value="${product.floor}">

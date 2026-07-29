@@ -69,13 +69,18 @@ addButton.addEventListener("click", () => {
 
     products = loadProducts();
 
-    renderProducts(products);
+renderProducts(products);
 
-    articleInput.value = "";
-    nameInput.value = "";
-    cellInput.value = "";
+articleInput.value = "";
+nameInput.value = "";
+rowInput.value = "";
+floorInput.value = "";
+cellInput.value = "";
+nameInput.value = "";
 
-    showMessage(result.message, "success");
+document.querySelector('input[name="side"][value="Левая"]').checked = true;
+
+showMessage(result.message, "success");
 
 });
 
